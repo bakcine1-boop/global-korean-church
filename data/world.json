@@ -1,0 +1,21 @@
+[
+{"r":"eu","y":"1967","lon":13.4,"lat":52.52,"ko":["베를린기독교한인교회","베를린","파독 간호사들과 함께 시작"],"en":["Korean Church in Berlin","Berlin","Began with Korean nurses in Germany"],"u":"https://berlinhanin.com/"},
+{"r":"eu","y":"1969","lon":9.99,"lat":53.55,"ko":["함부르크 한인교회","함부르크","함부르크 첫 한인교회"],"en":["Korean Church in Hamburg","Hamburg","First Korean church in Hamburg"],"u":"https://hamburghanin.de/"},
+{"r":"eu","y":"1972","lon":2.35,"lat":48.85,"ko":["파리연합교회","파리","파리 첫 한인교회"],"en":["Korean Union Church of Paris","Paris","First Korean church in Paris"],"u":"https://www.parisyeonhap.com/"},
+{"r":"eu","y":"1978","lon":-0.12,"lat":51.5,"ko":["런던한인교회","런던","윔블던에서 시작"],"en":["London Korean Church","London","Began in Wimbledon"],"u":"https://www.londonkc.com/"},
+{"r":"as","y":"1908","lon":139.7,"lat":35.68,"ko":["재일대한기독교회 동경교회","도쿄","일본 첫 한인교회"],"en":["Tokyo Korean Christian Church","Tokyo","First Korean church in Japan"],"u":"https://www.tokyochurch.com/"},
+{"r":"as","y":"1980","lon":103.82,"lat":1.35,"ko":["싱가폴한인교회","싱가포르","싱가포르 첫 한인교회"],"en":["Korean Church in Singapore","Singapore","First Korean church in Singapore"],"u":"https://koreanchurch.sg/"},
+{"r":"oc","y":"1973","lon":144.96,"lat":-37.81,"ko":["멜본한인교회","멜버른","호주 첫 한인교회"],"en":["Korean Church of Melbourne","Melbourne","First Korean church in Australia"],"u":"https://melhans.org/"},
+{"r":"oc","y":"1974","lon":151.09,"lat":-33.87,"ko":["시드니한인연합교회","시드니","시드니 첫 한인교회"],"en":["Sydney Korean Uniting Church","Sydney","First Korean church in Sydney"],"u":"https://www.sydneykoruc.org/"},
+{"r":"oc","y":"1988","lon":174.76,"lat":-36.85,"ko":["오클랜드한인교회","오클랜드","오클랜드 첫 한인교회"],"en":["Korean Presbyterian Church of Auckland","Auckland","First Korean church in Auckland"],"u":"https://kpcanz.com/"},
+{"r":"sa","y":"1964","lon":-46.63,"lat":-23.53,"ko":["연합교회","상파울루","상파울루 첫 한인교회"],"en":["Igreja Yonhap","São Paulo","First Korean church in São Paulo"],"u":"https://igrejayonhap.com.br/"},
+{"r":"sa","y":"1966","lon":-58.42,"lat":-34.61,"ko":["한국인교회","부에노스아이레스","여러 한인교회의 뿌리"],"en":["Korean Church in Buenos Aires","Buenos Aires","Root of Korean churches in Argentina"],"u":"https://www.okpedia.kr/Contents/ContentsView?contentsId=GC95400383&localCode=csa","rec":1},
+{"r":"af","y":"","lon":36.82,"lat":-1.29,"ko":["나이로비한인교회","나이로비","동아프리카 첫 한인교회"],"en":["Nairobi Korean Church","Nairobi","First Korean church in East Africa"],"u":"https://nairobikoreanchurch.wordpress.com/"},
+{"r":"af","y":"1990","lon":28.05,"lat":-26.0,"ko":["요하네스버그 한인교회","요하네스버그","한·남아공 수교 전 시작"],"en":["Korean Church in Johannesburg","Johannesburg","Began before Korea–South Africa ties"],"u":"https://www.kosinnews.com/news/articleView.html?idxno=31425","rec":1},
+{"r":"na","y":"1903","lon":-157.84,"lat":21.31,"ko":["그리스도연합감리교회","호놀룰루","하와이 첫 한인교회"],"en":["Christ United Methodist Church","Honolulu","First Korean church in Hawaii"],"u":"https://encykorea.aks.ac.kr/Article/E0073685","rec":1},
+{"r":"na","y":"1904","lon":-118.38,"lat":33.97,"ko":["LA연합감리교회","로스앤젤레스","신흥우 전도사와 함께 시작"],"en":["Los Angeles Korean UMC","Los Angeles","Began with evangelist Heung-woo Shin"],"u":"https://www.lakumc.org/"},
+{"r":"na","y":"1904","lon":-122.3,"lat":37.75,"ko":["샌프란시스코한인연합감리교회","샌프란시스코","안창호 등 9명이 기초를 놓음"],"en":["San Francisco Korean UMC","San Francisco","Begun by Ahn Chang-ho and others"],"u":"https://encykorea.aks.ac.kr/Article/E0073688","rec":1},
+{"r":"na","y":"1921","lon":-73.97,"lat":40.81,"ko":["뉴욕한인교회","뉴욕","독립운동가와 유학생의 거점"],"en":["Korean Methodist Church and Institute","New York","Hub of the independence movement"],"u":"https://newyorkkoreanchurch.com/"},
+{"r":"na","y":"1967","lon":-79.41,"lat":43.76,"ko":["알파한인연합교회","토론토","토론토 첫 한인교회에서 시작"],"en":["Alpha Korean United Church","Toronto","From Toronto’s first Korean church"],"u":"https://tkuc.org/"},
+{"r":"na","y":"2013","lon":-76.82273,"lat":39.30182,"ko":["베다니 한인연합감리교회","엘리콧시티","글로벌판의 첫 연결 교회"],"en":["Bethany Korean UMC","Ellicott City","The first church linked here"],"u":{"ko":"https://bakcine1-boop.github.io/bethanykumc/","en":"https://bakcine1-boop.github.io/bethanykumc/en/"}}
+]

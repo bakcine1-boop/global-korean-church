@@ -1,0 +1,10 @@
+[
+  {
+    "id": "bethany",
+    "lon": -76.82273, "lat": 39.30182,
+    "ko": { "name": "베다니 한인연합감리교회", "place": "미국 메릴랜드 엘리콧시티", "group": "연합감리교회", "alt": "하늘에서 본 베다니 한인연합감리교회. 녹청색 첨탑과 붉은 벽돌 예배당" },
+    "en": { "name": "Bethany Korean United Methodist Church", "place": "Ellicott City, Maryland, USA", "group": "United Methodist", "alt": "Bethany Korean United Methodist Church from the air, with its green steeple and red brick sanctuary" },
+    "img": "img/bethany.webp",
+    "home": { "ko": "https://bakcine1-boop.github.io/bethanykumc/", "en": "https://bakcine1-boop.github.io/bethanykumc/en/" }
+  }
+]
