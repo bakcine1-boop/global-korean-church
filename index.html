@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>바다 건너 한인교회 | CTS 신앙의 유산</title>
-<meta name="description" content="해외 한인교회의 홈페이지를 한 곳씩 연결합니다. 첫 번째 교회는 미국 메릴랜드의 베다니 한인연합감리교회입니다.">
+<meta name="description" content="전 세계 한인교회와 한국교회의 선교사 파송을 나라별로 찾아봅니다. CTS 신앙의 유산 글로벌판입니다.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b1118">
 <meta property="og:title" content="바다 건너 한인교회 | CTS 신앙의 유산">
-<meta property="og:description" content="해외 한인교회의 홈페이지를 한 곳씩 연결합니다.">
+<meta property="og:description" content="전 세계 한인교회와 한국교회의 선교사 파송을 나라별로 찾아봅니다.">
 <meta property="og:url" content="https://global.churchhistory.kr/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://global.churchhistory.kr/img/og.jpg">
@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<a class="skip" href="#church" data-end data-t="skip">교회 홈페이지로 바로 가기</a>
+<a class="skip" href="#b4" data-world data-t="skip">나라 찾기로 바로 가기</a>
 <header class="bar">
   <a class="logo" href="#top"><img src="img/cts-mark-w.webp" alt="CTS" width="43" height="29"><span data-t="brand">신앙의 유산</span></a>
   <nav><a href="https://map.churchhistory.kr/" data-t="kr">한국판</a><button type="button" id="lang" lang="en">English</button></nav>
@@ -31,22 +31,28 @@
 <section class="trip" id="top">
   <div class="stage" id="stage">
     <canvas id="cv" aria-hidden="true"></canvas><div class="sc" id="sc"></div>
-    <div id="lbs" aria-hidden="true"></div>
+    <div id="lbs"></div>
     <div class="beat b1" id="b1">
       <h1 data-t="h1">바다 건너 한인교회</h1>
-      <p class="lead" data-t="lead">해외 한인교회의 홈페이지를 한 곳씩 연결합니다.</p>
-      <p class="go"><button type="button" class="btn" id="play" data-t="play">바다 건너가 보기</button><a class="tx" href="#church" data-end data-t="jump">바로 교회 보기</a></p>
+      <p class="lead" data-t="lead">흩어진 한인교회와 한국교회가 보낸 선교사를 나라별로 만나 보세요.</p>
+      <p class="go"><button type="button" class="btn" id="play" data-t="play">바다 건너가 보기</button><a class="tx" href="#b4" data-world data-t="jump">나라 찾기</a></p>
     </div>
     <div class="beat b2" id="b2"><p class="yr" data-t="d1">1903년 1월 13일</p><p class="tl" data-t="t1">첫 공식 이민자 102명이 하와이에 도착했습니다. 절반가량은 인천 내리교회 교인이었습니다.</p></div>
     <article class="beat b3" id="b3" tabindex="-1">
       <img id="c-i" src="img/bethany.webp" width="1440" height="810" alt="하늘에서 본 베다니 한인연합감리교회. 녹청색 첨탑과 붉은 벽돌 예배당">
       <p class="pl" id="c-p">미국 메릴랜드 엘리콧시티 · 연합감리교회</p>
       <h2 id="c-n">베다니 한인연합감리교회</h2>
-      <p class="go"><a class="btn" id="c-a" href="https://bakcine1-boop.github.io/bethanykumc/" target="_blank" rel="noopener">교회 홈페이지</a><a class="tx" id="c-b" lang="en" href="https://bakcine1-boop.github.io/bethanykumc/en/" target="_blank" rel="noopener">English</a><button type="button" class="tx" id="more" data-t="more">다른 대륙 교회</button></p>
+      <p class="go"><a class="btn" id="c-a" href="https://bakcine1-boop.github.io/bethanykumc/" target="_blank" rel="noopener">교회 홈페이지</a><a class="tx" id="c-b" lang="en" href="https://bakcine1-boop.github.io/bethanykumc/en/" target="_blank" rel="noopener">English</a><button type="button" class="tx" id="more" data-t="more">전 세계 보기</button></p>
     </article>
     <section class="beat b4" id="b4" aria-labelledby="h4">
-      <h2 id="h4" data-t="h4">세계의 한인교회</h2>
+      <h2 id="h4" class="sr" data-t="h4">세계로 흩어진 한인</h2>
+      <div class="md"><button type="button" id="m-c" aria-pressed="true" data-t="mc">한인교회</button><button type="button" id="m-m" aria-pressed="false" data-t="mm">선교사 파송</button></div>
+      <form class="qf" id="qf" role="search"><input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="ol" aria-autocomplete="list" aria-label="나라나 도시 이름" placeholder="나라나 도시 이름" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="submit" data-t="qg">찾기</button><ul id="ol" role="listbox" aria-labelledby="h4" hidden></ul></form>
+      <span class="sr" id="q-s" role="status"></span>
       <div class="tabs" id="tabs"></div>
+      <button type="button" class="back" id="back" hidden></button>
+      <h3 id="n-h" tabindex="-1" hidden></h3>
+      <p class="sum" id="sum"></p>
       <ul class="list" id="list"></ul>
     </section>
     <button type="button" class="x" id="x" data-t="stop">건너뛰기</button>
@@ -55,7 +61,7 @@
 </main>
 <footer>
   <div class="r"><b data-t="org">CTS기독교TV 콘텐츠지원국</b><a class="tx" href="https://map.churchhistory.kr/" data-t="krmap">한국의 등불 지도 보기</a></div>
-  <p class="nt" data-t="note">한국의 등불 하나는 교회 한 곳이며, 시·군·구 안의 대략적인 위치입니다. 빛의 길은 실제 이동 경로가 아니라 한국과 하와이, 교회를 이은 그림입니다. 1903년 이민 기록은 세계한민족문화대전을 따랐습니다. 지형은 Terrain Tiles, 해안선은 Natural Earth 자료입니다. 대륙별 교회의 창립 연도와 소개는 각 교회 홈페이지와 한국민족문화대백과사전, 세계한민족문화대전, 교계 언론을 따랐고 등불은 도시의 위치입니다. 교회 사진은 베다니 한인연합감리교회 홈페이지에서 가져왔습니다.</p>
+  <p class="nt" data-t="note">한국의 등불 하나는 교회 한 곳이며, 시·군·구 안의 대략적인 위치입니다. 빛의 길은 실제 이동 경로가 아니라 한국과 하와이, 교회를 이은 그림입니다. 1903년 이민 기록은 세계한민족문화대전을 따랐습니다. 지형은 Terrain Tiles, 해안선은 Natural Earth 자료입니다. 재외동포 수는 재외동포청 「2025 재외동포현황」(2024년 12월 31일 기준 추정)입니다. 선교사 수의 자료 출처는 한국선교연구원(KRIM) 「2024 한국선교현황」이며, 나라별 수는 사역 대상국 기준 추산이고 아시아는 한국 안에서 사역하는 1,468명을 뺐습니다. 대륙을 나누지 않은 기타 359명은 전체 수에만 들어 있습니다. 교회의 창립 연도와 소개는 각 교회 홈페이지와 백과사전, 교계 언론을 따랐습니다. 등불은 나라와 도시를 나타내고, 파송의 빛이 닿는 곳은 대륙을 나타내는 점이며 사역지가 아닙니다. 교회 사진은 베다니 한인연합감리교회 홈페이지에서 가져왔습니다.</p>
 </footer>
 <script src="globe.js"></script>
 <script src="main.js"></script>
