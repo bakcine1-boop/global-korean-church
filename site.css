@@ -13,7 +13,8 @@ img{display:block}a{color:inherit}button{font:inherit;letter-spacing:inherit;col
 .bar{position:fixed;inset:0 0 auto;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:0 var(--edge);height:64px;background:linear-gradient(rgba(11,17,24,.72),rgba(11,17,24,0));transition:background .3s}
 .bar a,.bar button{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center;padding:0}.logo{gap:10px;font-size:19px}.logo img{height:29px;width:auto}.bar nav{display:flex;gap:28px}
 .trip{position:relative;height:790vh}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#070c14}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#070c14 url(img/first.webp) center/cover}
+@media(max-width:800px){.stage{background-image:url(img/first-m.webp)}}
 canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.1s}canvas.on{opacity:1}
 .sc{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(7,12,20,.74),rgba(7,12,20,.3) 38%,rgba(7,12,20,0) 58%)}
 .beat{position:absolute;left:var(--edge);top:50%;transform:translateY(-50%);width:min(500px,42vw);opacity:0;visibility:hidden}
